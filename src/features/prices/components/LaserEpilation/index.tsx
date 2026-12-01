@@ -19,7 +19,8 @@ function LaserEpilation() {
   if (!type) return null;
   const group = type.info[Math.min(groupIndex, type.info.length - 1)];
   // Diode prices come in two columns: a course of 10 sessions and a single session
-  const zoneColumns = group?.zones.some((zone) => zone.variants.some((v) => v.price.length > 1))
+  const zoneColumns =
+  type.lazerType === "services.lazer_diod_name"
     ? ["services.sessions1"]
     : [];
 

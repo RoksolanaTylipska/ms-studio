@@ -72,11 +72,11 @@ export const Footer = () => {
               target="_blank"
               rel="noopener noreferrer"
             >
-              <PolicyText variant="bodyComfortaa">
+              <PolicyText
+                variant="bodyComfortaa"
+                sx={{ "&:hover": { textDecoration: "underline" } }}
+              >
                 {t("footer.developed")}{" "}
-                <span style={{ textDecoration: "underline" }}>
-                  Roksolana Tylipska{" "}
-                </span>
               </PolicyText>
             </Link>
           </PolicyText>
