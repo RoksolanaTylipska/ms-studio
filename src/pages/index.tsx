@@ -1,9 +1,11 @@
 import FAQ from "@/features/home/components/FAQ";
 import Feedback from "@/features/home/components/Feedback";
 import { VideoBlock } from "@/features/home/components/VideoBlock";
+import MobileHero from "@/features/home/components/MobileHero";
 import Masters from "@/features/home/components/Masters";
 import RemovalMethods from "@/features/home/components/RemovalMethods";
 import { Seo } from "@/components/Seo";
+import { Box } from "@mui/material";
 import Head from "next/head";
 import Photo from "../features/home/components/Photo";
 import Reviews from "../features/home/components/Reviews";
@@ -52,17 +54,15 @@ function Home() {
         <link
           rel="preload"
           as="image"
-          href="/assets/photos/carousel_1-mobile.webp"
-          media="(max-width: 767.98px)"
-        />
-        <link
-          rel="preload"
-          as="image"
           href="/assets/photos/carousel_1.webp"
           media="(min-width: 768px)"
         />
       </Head>
-      <WelcomeCarousel />
+      <MobileHero />
+      {/* Phones get MobileHero instead. The wrapper hides it: swiper.css overrides display on the slider itself */}
+      <Box sx={{ display: { xs: "none", sm: "block" } }}>
+        <WelcomeCarousel />
+      </Box>
       <RemovalMethods />
       <Prices mainTitle="header.services&prices" />
       <Masters />
