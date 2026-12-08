@@ -23,6 +23,7 @@
       "developed": "Developed by"
     },
     "home": {
+      "hero": { "city": "Lviv", "ourServices": "Our services" },
       "carousel": {
         "discount": "Discount on the first procedure",
         "slogan": "Your territory of <i>smoothness</i>",
