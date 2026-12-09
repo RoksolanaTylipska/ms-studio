@@ -41,7 +41,7 @@ export const City = styled(Typography)({
 
 export const Title = styled("h2")({
   fontFamily: SERIF,
-  margin: "0 10px 20px",
+  margin: "0 10px 10px",
   fontWeight: 400,
   fontSize: "clamp(26px, 9vw, 52px)",
   lineHeight: 1.15,
