@@ -86,12 +86,12 @@ export const ServicesLink = styled(Link)({
 
 export const TeamPhoto = styled(Box)({
   position: "relative",
-  aspectRatio: "1 / 1.19",
+  aspectRatio: "1 / 0.9",
   borderRadius: "28px",
   overflow: "hidden",
   backgroundColor: "#DBDBD9",
-  // Trims the empty backdrop above and below the team
-  "& img": { objectFit: "cover", objectPosition: "center 72%" },
+  // Shorter frame: shows everyone from the heads down to the knees
+  "& img": { objectFit: "cover", objectPosition: "center 30%" },
 });
 
 export const Banner = styled(Link)({
