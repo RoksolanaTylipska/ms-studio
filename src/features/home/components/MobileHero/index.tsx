@@ -1,4 +1,5 @@
 import { TitleStars } from "@/components";
+import { ROUTES } from "@/constants/routes";
 import { SITE_NAME } from "@/constants/site";
 import { servicePagePath, SERVICE_PAGES } from "@/features/servicePages/constants";
 import { useModalWindowContext } from "@/hooks/useModalWindowContext";
@@ -23,8 +24,7 @@ import {
   TopBar,
 } from "./styled";
 
-// Laser has its own banner, so the list holds the other services
-const LISTED_SERVICES = ["electroepilation", "sugaring", "waxing", "endosphere"];
+const LISTED_SERVICES = ["laser-epilation", "electroepilation", "sugaring", "waxing", "endosphere"];
 
 // First screen of the home page on phones (wider screens get the carousel)
 function MobileHero() {
@@ -94,6 +94,12 @@ function MobileHero() {
             </Link>
           </li>
         ))}
+        <li>
+          <Link href={ROUTES.courses}>
+            {t("header.courses")}
+            <ChevronRight />
+          </Link>
+        </li>
       </ServiceList>
     </Hero>
   );
