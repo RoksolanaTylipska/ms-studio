@@ -53,7 +53,7 @@ export const Actions = styled(Box)({
   display: "flex",
   alignItems: "center",
   gap: "28px",
-  margin: "0 6px 20px",
+  margin: "0 6px 12px",
   "& svg": { fontSize: "20px" },
 });
 
@@ -63,7 +63,7 @@ export const BookButton = styled("button")({
   justifyContent: "center",
   alignItems: "center",
   gap: "8px",
-  height: "52px",
+  height: "44px",
   borderRadius: "30px",
   backgroundColor: ACCENT,
   color: INK,
